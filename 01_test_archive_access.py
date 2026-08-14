@@ -42,7 +42,7 @@ TEST_CHANNEL = "CNNW"
 TEST_QUERY = "China"
 REQUEST_INTERVAL_SECONDS = 1.0
 CAPTION_WINDOW_SECONDS = 60
-DEFAULT_TIMEOUT = (15, 60)
+DEFAULT_TIMEOUT = (10, 30)
 USER_AGENT = "constructive-stability-tv-research/1.0 (academic caption test)"
 
 TIMESTAMP_RE = re.compile(
@@ -72,11 +72,11 @@ class PoliteSession:
             self.session.proxies.update({"http": self.proxy, "https": self.proxy})
 
         retry = Retry(
-            total=4,
-            connect=4,
-            read=4,
-            status=4,
-            backoff_factor=1.5,
+            total=2,
+            connect=2,
+            read=2,
+            status=2,
+            backoff_factor=1.0,
             status_forcelist=(429, 500, 502, 503, 504),
             allowed_methods=frozenset({"GET", "HEAD"}),
             respect_retry_after_header=True,
