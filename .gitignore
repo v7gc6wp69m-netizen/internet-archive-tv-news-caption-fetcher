@@ -1,0 +1,24 @@
+# Generated research artifacts (may contain copyrighted broadcast captions)
+data/
+logs/
+
+# Local legacy experiment retained for the researcher; it imports obsolete iatv
+test.py
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
